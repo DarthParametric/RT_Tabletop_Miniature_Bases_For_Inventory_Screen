@@ -409,3 +409,7 @@ _Screenshots/
 *.tga
 *.png
 *.fbx
+
+# Exclude the Generated folder to appease Kuru
+DPTabletopMiniatureBases/Generated/
+DPTabletopMiniatureBases/Generated.meta

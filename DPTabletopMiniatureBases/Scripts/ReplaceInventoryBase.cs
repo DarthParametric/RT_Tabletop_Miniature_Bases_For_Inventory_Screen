@@ -206,7 +206,7 @@ namespace DPTabletopMiniatureBases
 
         [HarmonyPatch(typeof(CharGenDollRoom), "UpdateDoll")]
         [HarmonyPostfix]
-        static void Dollroom_CharGenDollRoom_Postfix(CharGenDollRoom __instance)
+        static void CharGenDollRoom_Postfix(CharGenDollRoom __instance)
         {
             try
             {
@@ -234,7 +234,7 @@ namespace DPTabletopMiniatureBases
             }
             catch (Exception ex)
             {
-                Logger.Log($"Caught an exception in Dollroom_CharGenDollRoom_Postfix: \n{ex}");
+                Logger.Log($"Caught an exception in CharGenDollRoom_Postfix: \n{ex}");
             }
         }
 
@@ -286,7 +286,7 @@ namespace DPTabletopMiniatureBases
 
                         if (name == "ServoskullLookTarget" || name == "DollRoomCharacterStand" || name.Contains("40K_Base_")) continue;
 
-                        if (name.Contains("Spacemarine") || name.Contains("UrolonDarkApostle") || name.Contains("CyberMastiff"))
+                        if (name.Contains("Spacemarine") || name.Contains("UrolonDarkApostle") || name.Contains("CyberMastiff") || name.Contains("Manipulus"))
                         {
                             BaseDiameter = 15;
                             LogDebug($"Found large base target {name}, setting base diameter to {BaseDiameter}.");
