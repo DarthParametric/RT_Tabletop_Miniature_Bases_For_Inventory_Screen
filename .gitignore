@@ -412,4 +412,4 @@ _Screenshots/
 
 # Exclude the Generated folder to appease Kuru
 DPTabletopMiniatureBases/Generated/
-DPTabletopMiniatureBases/Generated.meta
+Generated.meta
