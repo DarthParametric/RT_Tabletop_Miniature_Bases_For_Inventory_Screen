@@ -1,13 +1,13 @@
 {
 	"strings": {
 		"DPTabletopMiniatureBases_ReplaceHeader": {
-			"Text": "<b>Замена подставок фигурок:</b>"
+			"Text": "<b>Включить замену подставок персонажей:</b>"
 		},
 		"DPTabletopMiniatureBases_ReplaceLabel": {
-			"Text": "Включено"
+			"Text": "Заменить подставки"
 		},
 		"DPTabletopMiniatureBases_BaseHeader": {
-			"Text": "<b>Выберите материал основания:</b>"
+			"Text": "<b>Выберите тип подставки:</b>"
 		},
 		"DPTabletopMiniatureBases_BaseType1": {
 			"Text": "Без подставки"
@@ -16,28 +16,28 @@
 			"Text": "Глянцевый черный"
 		},
 		"DPTabletopMiniatureBases_BaseType3": {
-			"Text": "Искусственная трава"
+			"Text": "Имитация травы"
 		},
 		"DPTabletopMiniatureBases_BaseType4": {
-			"Text": "Алмазная пластина"
+			"Text": "Рифленый металл"
 		},
 		"DPTabletopMiniatureBases_BaseType5": {
 			"Text": "Металлическая плитка"
 		},
 		"DPTabletopMiniatureBases_BaseType6": {
-			"Text": "Керамическая Плитка"
+			"Text": "Керамическая плитка"
 		},
 		"DPTabletopMiniatureBases_BaseType7": {
-			"Text": "Стилизованная древесина"
+			"Text": "Стилизованное дерево"
 		},
 		"DPTabletopMiniatureBases_BaseType8": {
-			"Text": "Стилизованный Камень"
+			"Text": "Стилизованный камень"
 		},
 		"DPTabletopMiniatureBases_PPHeader": {
-			"Text": "<b>Отключить визуальные эффекты постобработки на экране персонажа:</b>"
+			"Text": "<b>Отключить постобработку на экране персонажа:</b>"
 		},
 		"DPTabletopMiniatureBases_PPSubhead": {
-			"Text": "(Удаляет полосы развертки, искажения, сервочереп и фоновое изображение)"
+			"Text": "(Убирает скан-линии, искажения, сервочереп и фоновое изображение)"
 		},
 		"DPTabletopMiniatureBases_PPLabel": {
 			"Text": "Отключить постобработку"
