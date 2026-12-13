@@ -57,6 +57,6 @@ Larger characters, such as Ulfar and Glaito, automatically switch to using a lar
 Machine translations for the config screen text have been added. If anyone is willing to provide proper translations, let me know.
 
 ## Acknowledgements
-Many thanks to the modders on the Owlcat Discord, but particularly microsoftenator2022, Kurufinve, and ADDB for helping to coach me through my ineptitude in order to get the mod working.
-
-Thanks to Kurufinve for providing improvements to the Russian translation.
+* Many thanks to the modders on the Owlcat Discord, but particularly microsoftenator2022, Kurufinve, and ADDB for helping to coach me through my ineptitude in order to get the mod working.
+* Thanks to Kurufinve for providing improvements to the Russian translation.
+* Thanks to JorianGrayd/MRokatansky for further improvements to the Russian translation.
